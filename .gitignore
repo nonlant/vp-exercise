@@ -3,6 +3,7 @@
 .env
 .env.backup
 .env.production
+.env.testing
 .phpactor.json
 .phpunit.result.cache
 /.fleet
@@ -20,6 +21,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+/.vagrant*
 Homestead.json
 Homestead.yaml
 Thumbs.db
